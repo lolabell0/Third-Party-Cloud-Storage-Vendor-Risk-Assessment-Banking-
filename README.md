@@ -1,4 +1,4 @@
-# 🏦 Third-Party Cloud Storage Vendor Risk Assessment (Banking)
+#  Third-Party Cloud Storage Vendor Risk Assessment (Banking)
 
 ![Cybersecurity](https://img.shields.io/badge/Field-Cybersecurity-blue)
 ![Topic](https://img.shields.io/badge/Topic-Vendor%20Risk%20Assessment-green)
